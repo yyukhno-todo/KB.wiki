@@ -1,6 +1,5 @@
 ![git-logo](Assets/Images/Git-Logo.png)
 
-# Git
 
 Git is a distributed version control system designed to handle everything from small to very large projects with speed and efficiency. It allows multiple developers to work on a codebase simultaneously, tracking changes and facilitating collaboration. Git was created by Linus Torvalds in 2005 for the development of the Linux kernel and has since become the most widely used version control system in software development. ([en.wikipedia.org](https://en.wikipedia.org/wiki/Git))
 

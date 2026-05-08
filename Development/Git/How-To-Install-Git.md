@@ -1,4 +1,3 @@
-# How to install Git
 
 https://git-scm.com/about/branching-and-merging
 
