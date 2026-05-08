@@ -7,5 +7,5 @@
 4. Click "Backup" button
 5. Backup is saved as zip file
 
-![](Backup1.png)
-![](Backup2.png)
+![](../Assets/Images/Backup1.png)
+![](../Assets/Images/Backup2.png)

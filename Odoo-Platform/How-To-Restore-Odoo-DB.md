@@ -10,10 +10,10 @@
 7. Click "Continue" button
 8. Waiting for restoring data base
 
-![](restore1.jpg)
-![](restore1a.jpg)
-![](restore2.jpg)
-![](restore3.jpg)
+![](../Assets/Images/Restore1.jpg)
+![](../Assets/Images/Restore1a.jpg)
+![](../Assets/Images/Restore2.jpg)
+![](../Assets/Images/Restore3.jpg)
 
 ---
 ## Restore database from dump.sql file
