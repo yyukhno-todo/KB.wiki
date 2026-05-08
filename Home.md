@@ -4,6 +4,6 @@ The Odoo Knowledge Base of AdvantISS.
 
 ## Sections
 
-1. [[Odoo-Platform/Odoo-Platform|Odoo-Platform]]
+1. [Odoo-Platform](Odoo-Platform/Odoo-Platform)
 2. [[Development]]
 3. [[Cases]]
