@@ -3,7 +3,7 @@
 
 ## 1. [Odoo Platform](1.Odoo%20Platform/README.md)
 
-## 2. [[Development]]
+## 2. [[2.Development/README]]
 
 ## 3. [Cases and Examples](3.Cases/README.md)
 
