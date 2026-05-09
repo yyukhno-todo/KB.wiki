@@ -21,6 +21,7 @@ Each of these platforms offers unique features and integrations, catering to dif
 
 ### Setting up my GitLab
 
+
 ---
 
 ## Book shelf
