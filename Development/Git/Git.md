@@ -29,23 +29,15 @@ Each of these platforms offers unique features and integrations, catering to dif
 
 ## Book shelf
 
-| ![](ProGit-Cover.png)<br>[PDF](ProGit.pdf) \| [epub](https://github.com/progit/progit2/releases/download/2.1.443/progit.epub) \| [mobi](https://github.com/progit/progit2/releases/download/2.1.443/progit.mobi) | ![](ProGit-RU-Cover.png)<br>RU [PDF](ProGit-RU.pdf) , <br>another RU [PDF](ProGit-RU-Alt.pdf),<br>[Online](https://git-scm.com/book/ru/v2)<br>[UA Online](https://github.com/progit/progit2-uk) |
-| :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
+| ![](Assets/Books/ProGit-Cover.png)<br>[PDF](Assets/Books/ProGit.pdf) \| [epub](https://github.com/progit/progit2/releases/download/2.1.443/progit.epub) \| [mobi](https://github.com/progit/progit2/releases/download/2.1.443/progit.mobi) | ![](Assets/Books/ProGit-RU-Cover.png)<br>RU [PDF](Assets/Books/ProGit-RU.pdf) , <br>another RU [PDF](Assets/BooksProGit-RU-Alt.pdf),<br>[Online](https://git-scm.com/book/ru/v2)<br>[UA Online](https://github.com/progit/progit2-uk) |
+| :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
 
-![](Git-Cheat-Sheet-1.png)
+![](Assets/Images/Git-Cheat-Sheet-1.png)
 
 ---
 
 ![](Git-Cheat-Sheet-2.png)
 
----
-
-[GitHub Cheat-sheet (PDF)](Git-Cheat-Sheet-Education.pdf)
-
----
-
-[GitLab Cheat-sheet (PDF)](Git-Cheat-Sheet.pdf)
-
----
-
-[Atlassian BitBucket Git Cheat-sheet (PDF)](Atlassian-Git-Cheatsheet.pdf)
+- [GitHub Cheat-sheet (PDF)](Assets/Books/Git-Cheat-Sheet-Education.pdf)
+- [GitLab Cheat-sheet (PDF)](Assets/Books/Git-Cheat-Sheet.pdf)
+- [Atlassian BitBucket Git Cheat-sheet (PDF)](Assets/Books/Atlassian-Git-Cheatsheet.pdf)
