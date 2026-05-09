@@ -13,9 +13,8 @@ GitHub, GitLab, and Bitbucket are web-based platforms that provide hosting for G
 
 Each of these platforms offers unique features and integrations, catering to different project needs and team preferences.
 
-### [How To Install Git](./How-To-Install-Git)
-
-### [[First-Time-Git-Setup]]
+- [How To Install Git](./How-To-Install-Git)
+- [[First-Time-Git-Setup]]
 
 ### Setting up my GitHub
 
