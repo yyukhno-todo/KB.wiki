@@ -19,11 +19,7 @@ Each of these platforms offers unique features and integrations, catering to dif
 
 ### Setting up my GitHub
 
-> TODO
-
 ### Setting up my GitLab
-
-> TODO
 
 ---
 
