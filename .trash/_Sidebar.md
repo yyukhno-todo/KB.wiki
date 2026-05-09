@@ -1,4 +1,4 @@
-## [[Home]]
+# [[Home]]
 
 ### [[Odoo-Platform]]
 - [[How-To-Install-Odoo-Instance-With-Docker]]
