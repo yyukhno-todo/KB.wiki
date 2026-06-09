@@ -1,7 +1,6 @@
 # YY's Odoo KB
 
-The Odoo Knowledge Base of AdvantISS.
-
+The Odoo Knowledge Base
 ## Sections
 
 1. [Odoo-Platform](Odoo-Platform/Odoo-Platform)
