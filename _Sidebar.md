@@ -1,4 +1,7 @@
 [[Home]]
 - [[Odoo Platform]]
 - [[Development]]
+	- [[Git]]
+	- [[Docker]]
+	- [[Claude]]
 - [[Cases]]
