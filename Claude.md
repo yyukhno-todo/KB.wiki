@@ -1,1 +1,1 @@
-- [Як налаштувати більш ніж один Claude Account](Use-Claude-with-Multi-Account.md) 
+- [Як налаштувати більш ніж один Claude Account](Use%20Claude%20with%20Multi%20Account.md) 
