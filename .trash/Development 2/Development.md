@@ -1,5 +1,5 @@
-## [Git](Git.md)
+## [[Git]]
 
-## [Docker](Docker.md)
+## [[Docker]]
 
-## [Claude](Claude.md)
+## [[Claude]]
