@@ -1,1 +1,1 @@
-- [Cash Flow in Odoo 19EE](Cash-Flow-in-Odoo-19EE.md)
+- [[Cash Flow in Odoo 19EE]]

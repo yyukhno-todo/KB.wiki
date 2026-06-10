@@ -71,6 +71,6 @@ volumes:
 
 #### Step 4: Configure Git
 
-_for example (Odoo 17 CE): [[How-To-Set-Up-Odoo17-With-Docker-On-Windows]]_
+_for example (Odoo 17 CE): [[How To Set Up Odoo17 With Docker On Windows]]_
 
-_for example (Odoo 18 CE): [[Odoo-18]]_
+_for example (Odoo 18 CE): [[Odoo 18 docker-compose]]_
